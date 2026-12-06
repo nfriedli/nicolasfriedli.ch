@@ -5,12 +5,12 @@ date: 2026-06-16
 lastMod: 2026-12-06
 ---
 
-**En décembre 2026, les [Favoris](https://developers.google.com/search/docs/appearance/favorites?hl=fr) de Google remplace à la fois Discover et les sources préférées.**
+**En décembre 2026, les [Favoris](https://developers.google.com/search/docs/appearance/favorites?hl=fr) de Google remplacent à la fois Discover et les sources préférées.**
 Il vous suffit de proposer un lien de ce type pour en profiter:
 
 <https://www.google.com/preferences/favorites?q=nicolasfriedli.ch>
 
-La suite de ce billet est conservée pour mémoire.
+La suite de ce billet est conservée uniquement pour mémoire.
 
 ----
 
