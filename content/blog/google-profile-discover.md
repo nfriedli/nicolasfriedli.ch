@@ -2,8 +2,17 @@
 title: Favoriser les Églises réformées de Suisse romande dans Google
 description: Avec Google Discover et les préférences de recherche, il est possible de rendre plus visibles des sites qui comptent à nos yeux. Voici quelques liens directs vers des présences protestantes réformées en ligne.
 date: 2026-06-16
-lastMod: 2026-07-08
+lastMod: 2026-12-06
 ---
+
+**En décembre 2026, les [Favoris](https://developers.google.com/search/docs/appearance/favorites?hl=fr) de Google remplace à la fois Discover et les sources préférées.**
+Il vous suffit de proposer un lien de ce type pour en profiter:
+
+<https://www.google.com/preferences/favorites?q=nicolasfriedli.ch>
+
+La suite de ce billet est conservée pour mémoire.
+
+----
 
 On voit de plus en plus de médias qui proposent un petit bouton pour s’abonner aux publications par Google.
 J’en ai ajouté un en pied de page de nicolasfriedli.ch.
